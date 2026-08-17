@@ -587,9 +587,9 @@ dependencies = [
 
 [[package]]
 name = "kangoufu"
-version = "0.1.0"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2a99ba6732629f81e0ea5c1f2e066f6a396b0290e3a0cceb55dc3a08ad0f43cd"
+checksum = "6e22815e68f446383b65b0a546771c8579635ee0aac3a933406173df76339c60"
 dependencies = [
  "base64ct",
  "ciborium",
